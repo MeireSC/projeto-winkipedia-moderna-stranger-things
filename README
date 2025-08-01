@@ -1,0 +1,47 @@
+# 🧪 Stranger Things – Wikipédia Moderna (5ª Temporada)
+
+Este projeto é uma recriação moderna de uma página da Wikipédia, com foco na 5ª temporada da série **Stranger Things**, utilizando **HTML5 semântico**, **CSS básico** integrado e práticas de **acessibilidade e navegação com links âncora**.
+
+---
+
+## 🎯 Objetivo do Projeto
+
+Este desafio faz parte da trilha de HTML da DIO e tem como objetivo praticar:
+
+- Estruturação semântica com HTML5
+- Estilização com CSS no mesmo arquivo
+- Navegação por links âncora
+- Inclusão de imagens e tabelas
+- Design mais moderno e visual
+- Organização para repositório GitHub
+
+---
+
+## 🖥️ Tecnologias utilizadas
+
+- HTML5
+- CSS3 (inline)
+- Sem frameworks externos
+
+---
+
+## 📌 Funcionalidades
+
+✅ Layout moderno com menu lateral  
+✅ Links âncoras para seções internas  
+✅ Tabela com dados da temporada  
+✅ Galeria com imagens da série  
+✅ Design responsivo para mobile  
+✅ Código simples e acessível  
+
+---
+
+## 🔗 Página original da Wikipédia
+
+Este projeto é baseado na seguinte página:  
+📄 [Stranger Things (5.ª temporada) – Wikipédia](https://pt.wikipedia.org/wiki/Stranger_Things_(5.%C2%AA_temporada))
+
+---
+
+## 📂 Estrutura de Pastas
+
